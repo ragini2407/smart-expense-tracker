@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Expense Tracker</title>
+</head>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<body>
+    <h1>Expense Tracker 💸</h1>
+<p>Track your daily expenses easily</p>
+<div>
+
+    <input type="text" id="desc" placeholder="Enter description">
+
+    <input type="number" id="amount" placeholder="Enter amount">
+
+    <input type="number" id="budget" placeholder="Set Monthly Budget">
+
+    <select id="category">
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Shopping</option>
+        <option>Other</option>
+    </select>
+
+    <button onclick="addExpense()">Add Expense</button>
+</div>
+<h2>Total: ₹ <span id="total">0</span></h2>
+<p id="warning"></p>
+<div id="summary"></div>
+<canvas id="myChart" width="400" height="400"></canvas>
+<ul id="list"></ul>
+<script src="script.js"></script>
+</body>
+</html>
